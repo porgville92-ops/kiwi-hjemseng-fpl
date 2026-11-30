@@ -4,27 +4,68 @@ on:
   push:
     paths:
       - '.github/workflows/sync.yml'
+      - 'server.js'
   schedule:
-    - cron: '*/5 * * * *'
+    # Off the top of the hour to reduce GitHub scheduler congestion.
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: fpl-data-sync
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
 
-      - name: Fetch latest league data
+      - name: Validate server syntax
+        run: node --check server.js
+
+      - name: Fetch official FPL data directly
+        shell: bash
         run: |
-          curl --fail --silent --show-error --retry 3 https://kiwi-hjemseng-fpl.onrender.com/league -o latest.tmp.json
+          set -euo pipefail
+          PORT=10000 node server.js > fpl-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+
+          for attempt in $(seq 1 15); do
+            if curl --fail --silent http://127.0.0.1:10000/health > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+
+          if ! curl --fail --show-error --silent --max-time 180 --retry 2 --retry-delay 3 \
+            http://127.0.0.1:10000/league -o latest.tmp.json; then
+            cat fpl-server.log
+            exit 1
+          fi
+
+          jq -e '(.league.id == 202061) and (.league.number_of_managers == 13) and
+            ((.standings | length) == 13) and
+            ([.standings[].gw_points] | all(type == "number")) and
+            (.processing_status.total_managers == 13) and
+            (.processing_status.safe_to_treat_as_final | type == "boolean")' latest.tmp.json > /dev/null
+
+          echo "Report gameweek: $(jq -r '.gameweek.id' latest.tmp.json)"
+          echo "Managers synchronized: $(jq -r '.processing_status.synchronized_managers' latest.tmp.json) of 13"
+          echo "Safe to treat as final: $(jq -r '.processing_status.safe_to_treat_as_final' latest.tmp.json)"
 
       - name: Check for substantive changes
         id: changes
         shell: bash
         run: |
+          set -euo pipefail
           if [ -f latest.json ]; then
             jq 'del(.generated_at)' latest.json > old.norm.json
             jq 'del(.generated_at)' latest.tmp.json > new.norm.json
