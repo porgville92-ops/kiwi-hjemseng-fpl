@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:33:40.634Z",
+  "generated_at": "2026-11-30T13:34:37.742Z",
   "data_source": "FPL official API (direct)",
   "league": {
     "id": 202061,
@@ -20,7 +20,8 @@
     "score_verified_managers": 13,
     "total_managers": 13,
     "safe_to_treat_as_final": false,
-    "warning": null
+    "ready_for_preliminary_recap": true,
+    "warning": "All manager scores agree, but FPL has not formally confirmed the gameweek"
   },
   "gw_statistics": {
     "average": 48.1,
