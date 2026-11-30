@@ -94,11 +94,12 @@ async function buildReport() {
     const transferCost = costs.find(x => x !== null) ?? 0;
     const leaguePoints = numberOrNull(row.event_total);
     const picksRawPoints = numberOrNull(picks.entry_history?.points);
-    const picksPoints = picksRawPoints === null ? null : picksRawPoints - transferCost;
+    const picksPoints = picksRawPoints;
     const historyRawPoints = numberOrNull(gh?.points);
-    const historyPoints = historyRawPoints === null ? null : historyRawPoints - (numberOrNull(gh?.event_transfers_cost) ?? 0);
-    const computedPoints = squad.reduce((sum, x) => sum + x.multiplier * x.live_points, 0) - transferCost;
+    const historyPoints = historyRawPoints;
+    const computedPoints = squad.reduce((sum, x) => sum + x.multiplier * x.live_points, 0);
 
+    // FPL round/event points are BEFORE transfer penalties; total standings include them.
     // A direct agreement between FPL picks and player scores takes precedence if
     // the league table itself has not caught up. Disagreements remain explicitly flagged.
     const picksMatchLive = picksPoints !== null && picksPoints === computedPoints;
@@ -113,7 +114,7 @@ async function buildReport() {
       rank: row.rank, last_rank: row.last_rank,
       rank_change: row.last_rank && row.rank ? row.last_rank - row.rank : 0,
       entry_id: id, team_name: row.entry_name, manager_name: row.player_name,
-      gw_points: gwPoints, total_points: row.total,
+      gw_points: gwPoints, net_gw_points: gwPoints - transferCost, total_points: row.total,
       overall_rank: entry?.summary_overall_rank ?? null,
       league_gw_points: leaguePoints,
       picks_gw_points: picksPoints,
