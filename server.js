@@ -156,7 +156,12 @@ async function buildReport() {
       score_verified_managers: verifiedManagers,
       total_managers: managers.length,
       safe_to_treat_as_final: !!event.finished && !!event.data_checked && allManagersSynchronized,
-      warning: allManagersSynchronized ? null : 'FPL sources disagree; do not publish official winners yet'
+      ready_for_preliminary_recap: allManagersSynchronized,
+      warning: !allManagersSynchronized
+        ? 'FPL sources disagree; do not publish official winners yet'
+        : (!event.finished || !event.data_checked)
+          ? 'All manager scores agree, but FPL has not formally confirmed the gameweek'
+          : null
     },
     gw_statistics: {
       average: Math.round(mean * 10) / 10, median,
