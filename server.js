@@ -97,24 +97,36 @@ async function buildReport() {
     const picksPoints = picksRawPoints;
     const historyRawPoints = numberOrNull(gh?.points);
     const historyPoints = historyRawPoints;
+    // The FPL picks list can already reflect automatic substitutions before the
+    // league, entry_history and bench totals are recalculated. The current XI
+    // multipliers are therefore the best provisional tally when we can reconcile
+    // the entire difference to players moving off the bench.
     const computedPoints = squad.reduce((sum, x) => sum + x.multiplier * x.live_points, 0);
-
-    // FPL round/event points are BEFORE transfer penalties; total standings include them.
-    // A direct agreement between FPL picks and player scores takes precedence if
-    // the league table itself has not caught up. Disagreements remain explicitly flagged.
-    const picksMatchLive = picksPoints !== null && picksPoints === computedPoints;
-    const gwPoints = picksMatchLive ? computedPoints : (leaguePoints ?? computedPoints);
-    const leagueMatchesLive = leaguePoints !== null && leaguePoints === computedPoints;
-    const historyMatchesLive = historyPoints !== null && historyPoints === computedPoints;
-    const scoreVerified = leagueMatchesLive && picksMatchLive;
-    const synchronized = scoreVerified && historyMatchesLive;
+    const computedBenchPoints = bench.reduce((sum, x) => sum + x.live_points, 0);
     const officialBench = numberOrNull(picks.entry_history?.points_on_bench)
       ?? numberOrNull(gh?.points_on_bench);
+    const autosubs = Array.isArray(picks.automatic_subs) ? picks.automatic_subs : [];
+
+    // Round points are before transfer penalties. League total includes any hits.
+    const officialSourcesAgree = leaguePoints !== null &&
+      picksPoints === leaguePoints && historyPoints === leaguePoints;
+    const synchronized = officialSourcesAgree && leaguePoints === computedPoints;
+    const pendingAutomaticSubs = !synchronized &&
+      officialSourcesAgree && autosubs.length > 0 &&
+      officialBench !== null &&
+      computedPoints !== leaguePoints &&
+      (computedPoints - leaguePoints) === (officialBench - computedBenchPoints);
+    const scoreVerified = synchronized || pendingAutomaticSubs;
+    const gwPoints = scoreVerified ? computedPoints : (leaguePoints ?? computedPoints);
+    const projectedTotal = numberOrNull(row.total) === null || leaguePoints === null
+      ? null : row.total + (gwPoints - leaguePoints);
     return {
       rank: row.rank, last_rank: row.last_rank,
       rank_change: row.last_rank && row.rank ? row.last_rank - row.rank : 0,
       entry_id: id, team_name: row.entry_name, manager_name: row.player_name,
       gw_points: gwPoints, net_gw_points: gwPoints - transferCost, total_points: row.total,
+      projected_total_points: projectedTotal, provisional_auto_subs: pendingAutomaticSubs,
+      points_basis: synchronized ? 'consistent_official_sources' : pendingAutomaticSubs ? 'projected_automatic_substitutions' : 'unverified',
       overall_rank: entry?.summary_overall_rank ?? null,
       league_gw_points: leaguePoints,
       picks_gw_points: picksPoints,
@@ -125,19 +137,29 @@ async function buildReport() {
       transfers: numberOrNull(picks.entry_history?.event_transfers) ?? numberOrNull(gh?.event_transfers),
       transfer_cost: transferCost,
       official_bench_points: officialBench,
-      computed_bench_points: bench.reduce((sum, x) => sum + x.live_points, 0),
+      computed_bench_points: computedBenchPoints,
       active_chip: picks.active_chip || null,
       captain: captain ? { name: captain.name, live_points: captain.live_points, multiplier: captain.multiplier } : null,
       vice_captain: vice ? { name: vice.name, live_points: vice.live_points } : null,
-      automatic_subs: picks.automatic_subs || [],
+      automatic_subs: autosubs,
       starting_xi: squad.filter(x => x.position <= 11),
       bench
     };
   }));
 
+  const provisionalRanking = [...managers].sort((a, b) =>
+    (b.projected_total_points ?? -Infinity) - (a.projected_total_points ?? -Infinity) ||
+    a.rank - b.rank);
+  provisionalRanking.forEach((manager, index) => {
+    manager.projected_rank = index > 0 &&
+      manager.projected_total_points === provisionalRanking[index - 1].projected_total_points
+        ? provisionalRanking[index - 1].projected_rank : index + 1;
+  });
+
   const synchronizedManagers = managers.filter(x => x.synchronized).length;
   const verifiedManagers = managers.filter(x => x.score_verified).length;
   const allManagersSynchronized = managers.length > 0 && synchronizedManagers === managers.length;
+  const allManagerScoresVerified = managers.length > 0 && verifiedManagers === managers.length;
   const scores = managers.map(x => x.gw_points).filter(isNumber).sort((a, b) => a - b);
   const mean = scores.reduce((sum, x) => sum + x, 0) / scores.length;
   const mid = Math.floor(scores.length / 2);
@@ -156,12 +178,15 @@ async function buildReport() {
       score_verified_managers: verifiedManagers,
       total_managers: managers.length,
       safe_to_treat_as_final: !!event.finished && !!event.data_checked && allManagersSynchronized,
-      ready_for_preliminary_recap: allManagersSynchronized,
-      warning: !allManagersSynchronized
-        ? 'FPL sources disagree; do not publish official winners yet'
-        : (!event.finished || !event.data_checked)
-          ? 'All manager scores agree, but FPL has not formally confirmed the gameweek'
-          : null
+      ready_for_preliminary_recap: allManagerScoresVerified,
+      provisional_autosub_managers: managers.filter(x => x.provisional_auto_subs).length,
+      warning: !allManagerScoresVerified
+        ? 'Unreconciled score differences; do not publish even a preliminary recap'
+        : !allManagersSynchronized
+          ? 'Automatic substitutions reconciled provisionally; league standings not yet fully updated'
+          : (!event.finished || !event.data_checked)
+            ? 'All manager scores agree, but FPL has not formally confirmed the gameweek'
+            : null
     },
     gw_statistics: {
       average: Math.round(mean * 10) / 10, median,
