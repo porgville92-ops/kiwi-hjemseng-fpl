@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:02:31.400Z",
+  "generated_at": "2026-12-15T08:31:41.541Z",
   "data_source": "FPL official API (direct)",
   "league": {
     "id": 202061,
@@ -25,7 +25,7 @@
     "warning": "All manager scores agree, but FPL has not formally confirmed the gameweek"
   },
   "gw_statistics": {
-    "average": 56.2,
+    "average": 56.4,
     "median": 53,
     "highest_score": {
       "manager": "Atle Kirkevold",
@@ -52,7 +52,7 @@
       "projected_total_points": 968,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 59293,
+      "overall_rank": 60476,
       "league_gw_points": 51,
       "picks_gw_points": 51,
       "computed_gw_points": 51,
@@ -61,8 +61,8 @@
       "synchronized": true,
       "transfers": 0,
       "transfer_cost": 0,
-      "official_bench_points": 2,
-      "computed_bench_points": 2,
+      "official_bench_points": 9,
+      "computed_bench_points": 9,
       "active_chip": null,
       "captain": {
         "name": "Haaland",
@@ -210,7 +210,7 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 0
+          "live_points": 7
         }
       ],
       "projected_rank": 1
@@ -228,7 +228,7 @@
       "projected_total_points": 913,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 540966,
+      "overall_rank": 554779,
       "league_gw_points": 71,
       "picks_gw_points": 71,
       "computed_gw_points": 71,
@@ -398,17 +398,17 @@
       "entry_id": 2523237,
       "team_name": "safi",
       "manager_name": "Zahidullah Safi",
-      "gw_points": 75,
-      "net_gw_points": 75,
-      "total_points": 902,
-      "projected_total_points": 902,
+      "gw_points": 77,
+      "net_gw_points": 77,
+      "total_points": 904,
+      "projected_total_points": 904,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 758233,
-      "league_gw_points": 75,
-      "picks_gw_points": 75,
-      "computed_gw_points": 75,
-      "history_gw_points": 75,
+      "overall_rank": 736398,
+      "league_gw_points": 77,
+      "picks_gw_points": 77,
+      "computed_gw_points": 77,
+      "history_gw_points": 77,
       "score_verified": true,
       "synchronized": true,
       "transfers": 1,
@@ -423,7 +423,7 @@
       },
       "vice_captain": {
         "name": "Solanke",
-        "live_points": 0
+        "live_points": 2
       },
       "automatic_subs": [],
       "starting_xi": [
@@ -524,7 +524,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": true,
-          "live_points": 0
+          "live_points": 2
         }
       ],
       "bench": [
@@ -580,7 +580,7 @@
       "projected_total_points": 899,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 806081,
+      "overall_rank": 827236,
       "league_gw_points": 62,
       "picks_gw_points": 62,
       "computed_gw_points": 62,
@@ -756,7 +756,7 @@
       "projected_total_points": 883,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 1190199,
+      "overall_rank": 1222491,
       "league_gw_points": 41,
       "picks_gw_points": 41,
       "computed_gw_points": 41,
@@ -932,7 +932,7 @@
       "projected_total_points": 874,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 1461263,
+      "overall_rank": 1501367,
       "league_gw_points": 47,
       "picks_gw_points": 47,
       "computed_gw_points": 47,
@@ -1108,7 +1108,7 @@
       "projected_total_points": 852,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 2203090,
+      "overall_rank": 2261611,
       "league_gw_points": 48,
       "picks_gw_points": 48,
       "computed_gw_points": 48,
@@ -1284,7 +1284,7 @@
       "projected_total_points": 843,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 2543585,
+      "overall_rank": 2609129,
       "league_gw_points": 54,
       "picks_gw_points": 54,
       "computed_gw_points": 54,
@@ -1460,7 +1460,7 @@
       "projected_total_points": 841,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 2625429,
+      "overall_rank": 2692408,
       "league_gw_points": 80,
       "picks_gw_points": 80,
       "computed_gw_points": 80,
@@ -1636,7 +1636,7 @@
       "projected_total_points": 841,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 2647629,
+      "overall_rank": 2714955,
       "league_gw_points": 53,
       "picks_gw_points": 53,
       "computed_gw_points": 53,
@@ -1812,7 +1812,7 @@
       "projected_total_points": 826,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 3237763,
+      "overall_rank": 3314273,
       "league_gw_points": 66,
       "picks_gw_points": 66,
       "computed_gw_points": 66,
@@ -1821,8 +1821,8 @@
       "synchronized": true,
       "transfers": 0,
       "transfer_cost": 0,
-      "official_bench_points": -1,
-      "computed_bench_points": -1,
+      "official_bench_points": 2,
+      "computed_bench_points": 2,
       "active_chip": null,
       "captain": {
         "name": "Haaland",
@@ -1952,7 +1952,7 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 0
+          "live_points": 3
         },
         {
           "id": 305,
@@ -1988,7 +1988,7 @@
       "projected_total_points": 810,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 3949228,
+      "overall_rank": 4033438,
       "league_gw_points": 43,
       "picks_gw_points": 43,
       "computed_gw_points": 43,
@@ -2164,7 +2164,7 @@
       "projected_total_points": 692,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 8237923,
+      "overall_rank": 8284896,
       "league_gw_points": 40,
       "picks_gw_points": 40,
       "computed_gw_points": 40,
