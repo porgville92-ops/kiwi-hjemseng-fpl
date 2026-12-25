@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:33:58.931Z",
+  "generated_at": "2026-12-25T00:39:06.950Z",
   "data_source": "FPL official API (direct)",
   "league": {
     "id": 202061,
@@ -2219,7 +2219,7 @@
       "projected_total_points": 758,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 8142163,
+      "overall_rank": 8142157,
       "league_gw_points": 56,
       "picks_gw_points": 56,
       "computed_gw_points": 56,
