@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:12:20.106Z",
+  "generated_at": "2026-12-26T13:26:08.974Z",
   "data_source": "FPL official API (direct)",
   "league": {
     "id": 202061,
@@ -7,35 +7,35 @@
     "number_of_managers": 13
   },
   "gameweek": {
-    "id": 16,
-    "name": "Gameweek 16",
-    "deadline_time": "2026-12-19T11:00:00Z",
-    "finished": true,
-    "data_checked": true,
+    "id": 17,
+    "name": "Gameweek 17",
+    "deadline_time": "2026-12-26T11:00:00Z",
+    "finished": false,
+    "data_checked": false,
     "is_current": true
   },
   "processing_status": {
-    "all_managers_synchronized": true,
-    "synchronized_managers": 13,
-    "score_verified_managers": 13,
+    "all_managers_synchronized": false,
+    "synchronized_managers": 5,
+    "score_verified_managers": 5,
     "total_managers": 13,
-    "safe_to_treat_as_final": true,
-    "ready_for_preliminary_recap": true,
+    "safe_to_treat_as_final": false,
+    "ready_for_preliminary_recap": false,
     "provisional_autosub_managers": 0,
-    "warning": null
+    "warning": "Unreconciled score differences; do not publish even a preliminary recap"
   },
   "gw_statistics": {
-    "average": 79.5,
-    "median": 79,
+    "average": 4.2,
+    "median": 1,
     "highest_score": {
-      "manager": "Musti R",
-      "team": "Musti FC",
-      "points": 100
+      "manager": "Atle Kirkevold",
+      "team": "all stars 22",
+      "points": 15
     },
     "lowest_score": {
-      "manager": "Morten Fevang",
-      "team": "Team KiwiXL",
-      "points": 56
+      "manager": "Geir Bjørnsvik",
+      "team": "Gb26",
+      "points": 0
     }
   },
   "standings": [
@@ -46,32 +46,32 @@
       "entry_id": 1051244,
       "team_name": "FK tittelforsvarer",
       "manager_name": "Tommy Simensen",
-      "gw_points": 94,
-      "net_gw_points": 94,
-      "total_points": 1064,
-      "projected_total_points": 1064,
+      "gw_points": 1,
+      "net_gw_points": 1,
+      "total_points": 1065,
+      "projected_total_points": 1065,
       "provisional_auto_subs": false,
-      "points_basis": "consistent_official_sources",
-      "overall_rank": 55883,
-      "league_gw_points": 94,
-      "picks_gw_points": 94,
-      "computed_gw_points": 94,
-      "history_gw_points": 94,
-      "score_verified": true,
-      "synchronized": true,
-      "transfers": 2,
+      "points_basis": "unverified",
+      "overall_rank": 63217,
+      "league_gw_points": 1,
+      "picks_gw_points": 0,
+      "computed_gw_points": 1,
+      "history_gw_points": 0,
+      "score_verified": false,
+      "synchronized": false,
+      "transfers": 1,
       "transfer_cost": 0,
-      "official_bench_points": 5,
-      "computed_bench_points": 5,
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
       "active_chip": null,
       "captain": {
         "name": "Haaland",
-        "live_points": 13,
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
-        "name": "Silva",
-        "live_points": 10
+        "name": "Wirtz",
+        "live_points": 0
       },
       "automatic_subs": [],
       "starting_xi": [
@@ -82,34 +82,34 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
-        },
-        {
-          "id": 334,
-          "name": "Muharemović",
-          "position": 2,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 6
+          "live_points": 0
         },
         {
           "id": 115,
           "name": "De Cuyper",
-          "position": 3,
+          "position": 2,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 14
+          "live_points": 0
         },
         {
           "id": 566,
           "name": "Silva",
+          "position": 3,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 334,
+          "name": "Muharemović",
           "position": 4,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": true,
-          "live_points": 10
+          "vice_captain": false,
+          "live_points": 0
         },
         {
           "id": 154,
@@ -118,7 +118,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
           "id": 124,
@@ -127,7 +127,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
         },
         {
           "id": 40,
@@ -136,7 +136,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 366,
@@ -144,17 +144,17 @@
           "position": 8,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": false,
-          "live_points": 6
+          "vice_captain": true,
+          "live_points": 0
         },
         {
-          "id": 379,
-          "name": "Isak",
+          "id": 165,
+          "name": "João Pedro",
           "position": 9,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 411,
@@ -163,7 +163,7 @@
           "multiplier": 2,
           "captain": true,
           "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
         },
         {
           "id": 346,
@@ -172,7 +172,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 11
+          "live_points": 1
         }
       ],
       "bench": [
@@ -186,22 +186,22 @@
           "live_points": 0
         },
         {
-          "id": 183,
-          "name": "Rudoni",
+          "id": 112,
+          "name": "Van Hecke",
           "position": 13,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 112,
-          "name": "Van Hecke",
+          "id": 183,
+          "name": "Rudoni",
           "position": 14,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
           "id": 277,
@@ -222,41 +222,34 @@
       "entry_id": 412435,
       "team_name": "Bentekkers",
       "manager_name": "Marius Kamfjord",
-      "gw_points": 79,
-      "net_gw_points": 79,
-      "total_points": 992,
-      "projected_total_points": 992,
+      "gw_points": 14,
+      "net_gw_points": 14,
+      "total_points": 1006,
+      "projected_total_points": 1006,
       "provisional_auto_subs": false,
-      "points_basis": "consistent_official_sources",
-      "overall_rank": 743445,
-      "league_gw_points": 79,
-      "picks_gw_points": 79,
-      "computed_gw_points": 79,
-      "history_gw_points": 79,
-      "score_verified": true,
-      "synchronized": true,
-      "transfers": 0,
+      "points_basis": "unverified",
+      "overall_rank": 575340,
+      "league_gw_points": 14,
+      "picks_gw_points": 0,
+      "computed_gw_points": 14,
+      "history_gw_points": 0,
+      "score_verified": false,
+      "synchronized": false,
+      "transfers": 1,
       "transfer_cost": 0,
-      "official_bench_points": 2,
-      "computed_bench_points": 2,
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
       "active_chip": null,
       "captain": {
         "name": "Haaland",
-        "live_points": 13,
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
         "name": "Wirtz",
-        "live_points": 6
+        "live_points": 0
       },
-      "automatic_subs": [
-        {
-          "entry": 412435,
-          "element_in": 175,
-          "element_out": 8,
-          "event": 16
-        }
-      ],
+      "automatic_subs": [],
       "starting_xi": [
         {
           "id": 1,
@@ -265,52 +258,52 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
-        },
-        {
-          "id": 4,
-          "name": "Gabriel",
-          "position": 2,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
           "id": 115,
           "name": "De Cuyper",
+          "position": 2,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 4,
+          "name": "Gabriel",
           "position": 3,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 14
+          "live_points": 0
         },
         {
-          "id": 175,
-          "name": "van Ewijk",
+          "id": 8,
+          "name": "Calafiori",
           "position": 4,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 53,
-          "name": "Manzambi",
+          "id": 40,
+          "name": "Rogers",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 11
+          "live_points": 0
         },
         {
-          "id": 68,
-          "name": "Tavernier",
+          "id": 480,
+          "name": "Gibbs-White",
           "position": 6,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
           "id": 366,
@@ -319,16 +312,16 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": true,
-          "live_points": 6
+          "live_points": 0
         },
         {
-          "id": 480,
-          "name": "Gibbs-White",
+          "id": 53,
+          "name": "Manzambi",
           "position": 8,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 6
         },
         {
           "id": 124,
@@ -337,7 +330,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
         },
         {
           "id": 411,
@@ -346,7 +339,7 @@
           "multiplier": 2,
           "captain": true,
           "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
         },
         {
           "id": 166,
@@ -355,7 +348,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 8
         }
       ],
       "bench": [
@@ -369,8 +362,8 @@
           "live_points": 0
         },
         {
-          "id": 8,
-          "name": "Calafiori",
+          "id": 175,
+          "name": "van Ewijk",
           "position": 13,
           "multiplier": 0,
           "captain": false,
@@ -384,7 +377,7 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 272,
@@ -400,48 +393,48 @@
     },
     {
       "rank": 3,
-      "last_rank": 4,
-      "rank_change": 1,
+      "last_rank": 3,
+      "rank_change": 0,
       "entry_id": 1563124,
       "team_name": "Gb26",
       "manager_name": "Geir Bjørnsvik",
-      "gw_points": 84,
-      "net_gw_points": 84,
+      "gw_points": 0,
+      "net_gw_points": 0,
       "total_points": 985,
       "projected_total_points": 985,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 881219,
-      "league_gw_points": 84,
-      "picks_gw_points": 84,
-      "computed_gw_points": 84,
-      "history_gw_points": 84,
+      "overall_rank": 974258,
+      "league_gw_points": 0,
+      "picks_gw_points": 0,
+      "computed_gw_points": 0,
+      "history_gw_points": 0,
       "score_verified": true,
       "synchronized": true,
-      "transfers": 0,
+      "transfers": 2,
       "transfer_cost": 0,
-      "official_bench_points": 25,
-      "computed_bench_points": 25,
+      "official_bench_points": 0,
+      "computed_bench_points": 1,
       "active_chip": null,
       "captain": {
-        "name": "Haaland",
-        "live_points": 13,
+        "name": "Rogers",
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
-        "name": "De Cuyper",
-        "live_points": 14
+        "name": "Haaland",
+        "live_points": 0
       },
       "automatic_subs": [],
       "starting_xi": [
         {
-          "id": 109,
-          "name": "Verbruggen",
+          "id": 1,
+          "name": "Raya",
           "position": 1,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
         },
         {
           "id": 115,
@@ -449,8 +442,8 @@
           "position": 2,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": true,
-          "live_points": 14
+          "vice_captain": false,
+          "live_points": 0
         },
         {
           "id": 4,
@@ -459,25 +452,25 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
-        },
-        {
-          "id": 334,
-          "name": "Muharemović",
-          "position": 4,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 6
+          "live_points": 0
         },
         {
           "id": 87,
           "name": "Ajer",
+          "position": 4,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 15,
@@ -486,16 +479,16 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 40,
           "name": "Rogers",
           "position": 7,
-          "multiplier": 1,
-          "captain": false,
+          "multiplier": 2,
+          "captain": true,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 124,
@@ -504,118 +497,111 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
         },
         {
-          "id": 79,
-          "name": "Evanilson",
+          "id": 156,
+          "name": "Neto",
           "position": 9,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 346,
-          "name": "Calvert-Lewin",
+          "id": 249,
+          "name": "Barry",
           "position": 10,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 11
+          "live_points": 0
         },
         {
           "id": 411,
           "name": "Haaland",
           "position": 11,
-          "multiplier": 2,
-          "captain": true,
-          "vice_captain": false,
-          "live_points": 13
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": true,
+          "live_points": 0
         }
       ],
       "bench": [
         {
-          "id": 1,
-          "name": "Raya",
+          "id": 109,
+          "name": "Verbruggen",
           "position": 12,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 453,
-          "name": "Barnes",
+          "id": 334,
+          "name": "Muharemović",
           "position": 13,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 18
+          "live_points": 0
         },
         {
-          "id": 173,
-          "name": "Thomas",
+          "id": 346,
+          "name": "Calvert-Lewin",
           "position": 14,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 4
+          "live_points": 1
         },
         {
-          "id": 94,
-          "name": "Schade",
+          "id": 173,
+          "name": "Thomas",
           "position": 15,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         }
       ],
       "projected_rank": 3
     },
     {
       "rank": 4,
-      "last_rank": 3,
-      "rank_change": -1,
+      "last_rank": 4,
+      "rank_change": 0,
       "entry_id": 2523237,
       "team_name": "safi",
       "manager_name": "Zahidullah Safi",
-      "gw_points": 72,
-      "net_gw_points": 72,
+      "gw_points": 0,
+      "net_gw_points": 0,
       "total_points": 976,
       "projected_total_points": 976,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 1094930,
-      "league_gw_points": 72,
-      "picks_gw_points": 72,
-      "computed_gw_points": 72,
-      "history_gw_points": 72,
+      "overall_rank": 1198209,
+      "league_gw_points": 0,
+      "picks_gw_points": 0,
+      "computed_gw_points": 0,
+      "history_gw_points": 0,
       "score_verified": true,
       "synchronized": true,
-      "transfers": 0,
+      "transfers": 1,
       "transfer_cost": 0,
-      "official_bench_points": 12,
-      "computed_bench_points": 12,
-      "active_chip": "freehit",
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
+      "active_chip": null,
       "captain": {
         "name": "Haaland",
-        "live_points": 13,
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
-        "name": "Gyökeres",
+        "name": "Delap",
         "live_points": 0
       },
-      "automatic_subs": [
-        {
-          "entry": 2523237,
-          "element_in": 579,
-          "element_out": 25,
-          "event": 16
-        }
-      ],
+      "automatic_subs": [],
       "starting_xi": [
         {
           "id": 1,
@@ -624,43 +610,43 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 391,
-          "name": "Gvardiol",
+          "id": 566,
+          "name": "Silva",
           "position": 2,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 5
+          "live_points": 0
         },
         {
-          "id": 449,
-          "name": "Hall",
+          "id": 115,
+          "name": "De Cuyper",
           "position": 3,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 7
+          "live_points": 0
         },
         {
-          "id": 387,
-          "name": "O'Reilly",
+          "id": 504,
+          "name": "Vuskovic",
           "position": 4,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
-          "id": 579,
-          "name": "Araujo",
+          "id": 40,
+          "name": "Rogers",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
           "id": 124,
@@ -669,34 +655,34 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
         },
         {
-          "id": 15,
-          "name": "Ødegaard",
+          "id": 156,
+          "name": "Neto",
           "position": 7,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 453,
-          "name": "Barnes",
+          "id": 68,
+          "name": "Tavernier",
           "position": 8,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 18
+          "live_points": 0
         },
         {
-          "id": 40,
-          "name": "Rogers",
+          "id": 15,
+          "name": "Ødegaard",
           "position": 9,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 411,
@@ -705,15 +691,15 @@
           "multiplier": 2,
           "captain": true,
           "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
         },
         {
-          "id": 464,
-          "name": "Wissa",
+          "id": 167,
+          "name": "Delap",
           "position": 11,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": false,
+          "vice_captain": true,
           "live_points": 0
         }
       ],
@@ -725,71 +711,71 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": -4
-        },
-        {
-          "id": 25,
-          "name": "Gyökeres",
-          "position": 13,
-          "multiplier": 0,
-          "captain": false,
-          "vice_captain": true,
           "live_points": 0
         },
         {
-          "id": 156,
-          "name": "Neto",
+          "id": 79,
+          "name": "Evanilson",
+          "position": 13,
+          "multiplier": 0,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 416,
+          "name": "De Ligt",
           "position": 14,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 115,
-          "name": "De Cuyper",
+          "id": 472,
+          "name": "Murillo",
           "position": 15,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 14
+          "live_points": 0
         }
       ],
       "projected_rank": 4
     },
     {
       "rank": 5,
-      "last_rank": 6,
-      "rank_change": 1,
+      "last_rank": 5,
+      "rank_change": 0,
       "entry_id": 4233296,
       "team_name": "Musti FC",
       "manager_name": "Musti R",
-      "gw_points": 100,
-      "net_gw_points": 100,
-      "total_points": 974,
-      "projected_total_points": 974,
+      "gw_points": 1,
+      "net_gw_points": 1,
+      "total_points": 975,
+      "projected_total_points": 975,
       "provisional_auto_subs": false,
-      "points_basis": "consistent_official_sources",
-      "overall_rank": 1135461,
-      "league_gw_points": 100,
-      "picks_gw_points": 100,
-      "computed_gw_points": 100,
-      "history_gw_points": 100,
-      "score_verified": true,
-      "synchronized": true,
-      "transfers": 1,
+      "points_basis": "unverified",
+      "overall_rank": 1210676,
+      "league_gw_points": 1,
+      "picks_gw_points": 0,
+      "computed_gw_points": 1,
+      "history_gw_points": 0,
+      "score_verified": false,
+      "synchronized": false,
+      "transfers": 0,
       "transfer_cost": 0,
-      "official_bench_points": 14,
-      "computed_bench_points": 14,
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
       "active_chip": null,
       "captain": {
-        "name": "Groß",
-        "live_points": 8,
+        "name": "Haaland",
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
-        "name": "Haaland",
-        "live_points": 13
+        "name": "B.Fernandes",
+        "live_points": 0
       },
       "automatic_subs": [],
       "starting_xi": [
@@ -800,7 +786,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 115,
@@ -809,7 +795,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 14
+          "live_points": 0
         },
         {
           "id": 449,
@@ -818,7 +804,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 7
+          "live_points": 0
         },
         {
           "id": 504,
@@ -827,25 +813,25 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 6
+          "live_points": 0
         },
         {
-          "id": 279,
-          "name": "Ajayi",
+          "id": 8,
+          "name": "Calafiori",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
           "id": 124,
           "name": "Groß",
           "position": 6,
-          "multiplier": 2,
-          "captain": true,
+          "multiplier": 1,
+          "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
         },
         {
           "id": 366,
@@ -854,7 +840,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 6
+          "live_points": 0
         },
         {
           "id": 426,
@@ -862,8 +848,8 @@
           "position": 8,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": false,
-          "live_points": 15
+          "vice_captain": true,
+          "live_points": 0
         },
         {
           "id": 453,
@@ -872,25 +858,25 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 18
+          "live_points": 0
         },
         {
-          "id": 79,
-          "name": "Evanilson",
+          "id": 346,
+          "name": "Calvert-Lewin",
           "position": 10,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 1
         },
         {
           "id": 411,
           "name": "Haaland",
           "position": 11,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": true,
-          "live_points": 13
+          "multiplier": 2,
+          "captain": true,
+          "vice_captain": false,
+          "live_points": 0
         }
       ],
       "bench": [
@@ -901,20 +887,20 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 346,
-          "name": "Calvert-Lewin",
+          "id": 79,
+          "name": "Evanilson",
           "position": 13,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 11
+          "live_points": 0
         },
         {
-          "id": 8,
-          "name": "Calafiori",
+          "id": 279,
+          "name": "Ajayi",
           "position": 14,
           "multiplier": 0,
           "captain": false,
@@ -928,53 +914,46 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         }
       ],
       "projected_rank": 5
     },
     {
       "rank": 6,
-      "last_rank": 5,
-      "rank_change": -1,
+      "last_rank": 6,
+      "rank_change": 0,
       "entry_id": 7195532,
       "team_name": "John Obi Mikel",
       "manager_name": "Mikkel HansenDagsberg",
-      "gw_points": 72,
-      "net_gw_points": 72,
+      "gw_points": 0,
+      "net_gw_points": 0,
       "total_points": 954,
       "projected_total_points": 954,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 1659917,
-      "league_gw_points": 72,
-      "picks_gw_points": 72,
-      "computed_gw_points": 72,
-      "history_gw_points": 72,
+      "overall_rank": 1784865,
+      "league_gw_points": 0,
+      "picks_gw_points": 0,
+      "computed_gw_points": 0,
+      "history_gw_points": 0,
       "score_verified": true,
       "synchronized": true,
-      "transfers": 3,
+      "transfers": 0,
       "transfer_cost": 0,
-      "official_bench_points": 6,
-      "computed_bench_points": 6,
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
       "active_chip": null,
       "captain": {
         "name": "Haaland",
-        "live_points": 13,
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
         "name": "Groß",
-        "live_points": 8
+        "live_points": 0
       },
-      "automatic_subs": [
-        {
-          "entry": 7195532,
-          "element_in": 304,
-          "element_out": 8,
-          "event": 16
-        }
-      ],
+      "automatic_subs": [],
       "starting_xi": [
         {
           "id": 226,
@@ -983,16 +962,16 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
-          "id": 304,
-          "name": "O'Shea",
+          "id": 8,
+          "name": "Calafiori",
           "position": 2,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 504,
@@ -1001,7 +980,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 6
+          "live_points": 0
         },
         {
           "id": 115,
@@ -1010,7 +989,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 14
+          "live_points": 0
         },
         {
           "id": 124,
@@ -1019,7 +998,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": true,
-          "live_points": 8
+          "live_points": 0
         },
         {
           "id": 40,
@@ -1028,7 +1007,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 68,
@@ -1037,7 +1016,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
           "id": 366,
@@ -1046,7 +1025,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 6
+          "live_points": 0
         },
         {
           "id": 411,
@@ -1055,7 +1034,7 @@
           "multiplier": 2,
           "captain": true,
           "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
         },
         {
           "id": 79,
@@ -1064,7 +1043,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 379,
@@ -1073,7 +1052,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         }
       ],
       "bench": [
@@ -1087,8 +1066,8 @@
           "live_points": 0
         },
         {
-          "id": 8,
-          "name": "Calafiori",
+          "id": 304,
+          "name": "O'Shea",
           "position": 13,
           "multiplier": 0,
           "captain": false,
@@ -1102,7 +1081,7 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 418,
@@ -1111,107 +1090,100 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 4
+          "live_points": 0
         }
       ],
       "projected_rank": 6
     },
     {
       "rank": 7,
-      "last_rank": 10,
-      "rank_change": 3,
-      "entry_id": 4003846,
-      "team_name": "SNFC",
-      "manager_name": "Said Noorullah",
-      "gw_points": 88,
-      "net_gw_points": 88,
-      "total_points": 931,
-      "projected_total_points": 931,
+      "last_rank": 8,
+      "rank_change": 1,
+      "entry_id": 725543,
+      "team_name": "all stars 22",
+      "manager_name": "Atle Kirkevold",
+      "gw_points": 15,
+      "net_gw_points": 15,
+      "total_points": 942,
+      "projected_total_points": 942,
       "provisional_auto_subs": false,
-      "points_basis": "consistent_official_sources",
-      "overall_rank": 2393381,
-      "league_gw_points": 88,
-      "picks_gw_points": 88,
-      "computed_gw_points": 88,
-      "history_gw_points": 88,
-      "score_verified": true,
-      "synchronized": true,
-      "transfers": 2,
+      "points_basis": "unverified",
+      "overall_rank": 2164516,
+      "league_gw_points": 15,
+      "picks_gw_points": 0,
+      "computed_gw_points": 15,
+      "history_gw_points": 0,
+      "score_verified": false,
+      "synchronized": false,
+      "transfers": 0,
       "transfer_cost": 0,
-      "official_bench_points": 1,
+      "official_bench_points": 0,
       "computed_bench_points": 1,
       "active_chip": null,
       "captain": {
-        "name": "Evanilson",
-        "live_points": 2,
+        "name": "Haaland",
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
-        "name": "Trafford",
-        "live_points": 6
+        "name": "De Cuyper",
+        "live_points": 0
       },
-      "automatic_subs": [
-        {
-          "entry": 4003846,
-          "element_in": 449,
-          "element_out": 8,
-          "event": 16
-        }
-      ],
+      "automatic_subs": [],
       "starting_xi": [
         {
-          "id": 385,
-          "name": "Trafford",
+          "id": 1,
+          "name": "Raya",
           "position": 1,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": true,
-          "live_points": 6
-        },
-        {
-          "id": 115,
-          "name": "De Cuyper",
-          "position": 2,
-          "multiplier": 1,
-          "captain": false,
           "vice_captain": false,
-          "live_points": 14
-        },
-        {
-          "id": 449,
-          "name": "Hall",
-          "position": 3,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 7
+          "live_points": 0
         },
         {
           "id": 4,
           "name": "Gabriel",
-          "position": 4,
+          "position": 2,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
-          "id": 70,
-          "name": "Kluivert",
+          "id": 387,
+          "name": "O'Reilly",
+          "position": 3,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "position": 4,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": true,
+          "live_points": 0
+        },
+        {
+          "id": 15,
+          "name": "Ødegaard",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 45,
-          "name": "McGinn",
+          "id": 53,
+          "name": "Manzambi",
           "position": 6,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 6
         },
         {
           "id": 453,
@@ -1220,21 +1192,30 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 18
+          "live_points": 0
         },
         {
-          "id": 53,
-          "name": "Manzambi",
+          "id": 45,
+          "name": "McGinn",
           "position": 8,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 11
+          "live_points": 1
         },
         {
-          "id": 124,
-          "name": "Groß",
+          "id": 411,
+          "name": "Haaland",
           "position": 9,
+          "multiplier": 2,
+          "captain": true,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 166,
+          "name": "N.Jackson",
+          "position": 10,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
@@ -1243,20 +1224,187 @@
         {
           "id": 79,
           "name": "Evanilson",
-          "position": 10,
-          "multiplier": 2,
-          "captain": true,
-          "vice_captain": false,
-          "live_points": 2
-        },
-        {
-          "id": 411,
-          "name": "Haaland",
           "position": 11,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
+        }
+      ],
+      "bench": [
+        {
+          "id": 226,
+          "name": "Pickford",
+          "position": 12,
+          "multiplier": 0,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 449,
+          "name": "Hall",
+          "position": 13,
+          "multiplier": 0,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 339,
+          "name": "Longstaff",
+          "position": 14,
+          "multiplier": 0,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 1
+        },
+        {
+          "id": 305,
+          "name": "Davis",
+          "position": 15,
+          "multiplier": 0,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        }
+      ],
+      "projected_rank": 7
+    },
+    {
+      "rank": 8,
+      "last_rank": 7,
+      "rank_change": -1,
+      "entry_id": 4003846,
+      "team_name": "SNFC",
+      "manager_name": "Said Noorullah",
+      "gw_points": 7,
+      "net_gw_points": 7,
+      "total_points": 938,
+      "projected_total_points": 938,
+      "provisional_auto_subs": false,
+      "points_basis": "unverified",
+      "overall_rank": 2294904,
+      "league_gw_points": 7,
+      "picks_gw_points": 0,
+      "computed_gw_points": 7,
+      "history_gw_points": 0,
+      "score_verified": false,
+      "synchronized": false,
+      "transfers": 0,
+      "transfer_cost": 0,
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
+      "active_chip": null,
+      "captain": {
+        "name": "Evanilson",
+        "live_points": 0,
+        "multiplier": 2
+      },
+      "vice_captain": {
+        "name": "Trafford",
+        "live_points": 0
+      },
+      "automatic_subs": [],
+      "starting_xi": [
+        {
+          "id": 385,
+          "name": "Trafford",
+          "position": 1,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": true,
+          "live_points": 0
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "position": 2,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 8,
+          "name": "Calafiori",
+          "position": 3,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 4,
+          "name": "Gabriel",
+          "position": 4,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 70,
+          "name": "Kluivert",
+          "position": 5,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 45,
+          "name": "McGinn",
+          "position": 6,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 1
+        },
+        {
+          "id": 53,
+          "name": "Manzambi",
+          "position": 7,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 6
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "position": 8,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "position": 9,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "position": 10,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 79,
+          "name": "Evanilson",
+          "position": 11,
+          "multiplier": 2,
+          "captain": true,
+          "vice_captain": false,
+          "live_points": 0
         }
       ],
       "bench": [
@@ -1270,8 +1418,8 @@
           "live_points": 0
         },
         {
-          "id": 8,
-          "name": "Calafiori",
+          "id": 449,
+          "name": "Hall",
           "position": 13,
           "multiplier": 0,
           "captain": false,
@@ -1294,127 +1442,127 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         }
       ],
-      "projected_rank": 7
+      "projected_rank": 8
     },
     {
-      "rank": 8,
-      "last_rank": 9,
+      "rank": 9,
+      "last_rank": 10,
       "rank_change": 1,
-      "entry_id": 725543,
-      "team_name": "all stars 22",
-      "manager_name": "Atle Kirkevold",
-      "gw_points": 83,
-      "net_gw_points": 83,
-      "total_points": 927,
-      "projected_total_points": 927,
+      "entry_id": 4150674,
+      "team_name": "heiaheia",
+      "manager_name": "Aleksander Strandmoe",
+      "gw_points": 8,
+      "net_gw_points": 4,
+      "total_points": 928,
+      "projected_total_points": 928,
       "provisional_auto_subs": false,
-      "points_basis": "consistent_official_sources",
-      "overall_rank": 2534687,
-      "league_gw_points": 83,
-      "picks_gw_points": 83,
-      "computed_gw_points": 83,
-      "history_gw_points": 83,
-      "score_verified": true,
-      "synchronized": true,
+      "points_basis": "unverified",
+      "overall_rank": 2659604,
+      "league_gw_points": 8,
+      "picks_gw_points": 0,
+      "computed_gw_points": 8,
+      "history_gw_points": 0,
+      "score_verified": false,
+      "synchronized": false,
       "transfers": 2,
-      "transfer_cost": 0,
-      "official_bench_points": 11,
-      "computed_bench_points": 11,
+      "transfer_cost": 4,
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
       "active_chip": null,
       "captain": {
-        "name": "Haaland",
-        "live_points": 13,
+        "name": "Groß",
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
-        "name": "De Cuyper",
-        "live_points": 14
+        "name": "N.Jackson",
+        "live_points": 8
       },
       "automatic_subs": [],
       "starting_xi": [
         {
-          "id": 1,
-          "name": "Raya",
+          "id": 109,
+          "name": "Verbruggen",
           "position": 1,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 4,
-          "name": "Gabriel",
+          "id": 8,
+          "name": "Calafiori",
           "position": 2,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
-        },
-        {
-          "id": 387,
-          "name": "O'Reilly",
-          "position": 3,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
           "id": 115,
           "name": "De Cuyper",
+          "position": 3,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 10,
+          "name": "White",
           "position": 4,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": true,
-          "live_points": 14
+          "vice_captain": false,
+          "live_points": 0
         },
         {
-          "id": 15,
-          "name": "Ødegaard",
+          "id": 40,
+          "name": "Rogers",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 53,
-          "name": "Manzambi",
+          "id": 366,
+          "name": "Wirtz",
           "position": 6,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 11
+          "live_points": 0
         },
         {
-          "id": 453,
-          "name": "Barnes",
+          "id": 426,
+          "name": "B.Fernandes",
           "position": 7,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 18
+          "live_points": 0
         },
         {
-          "id": 45,
-          "name": "McGinn",
+          "id": 428,
+          "name": "Cunha",
           "position": 8,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 411,
-          "name": "Haaland",
+          "id": 124,
+          "name": "Groß",
           "position": 9,
           "multiplier": 2,
           "captain": true,
           "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
         },
         {
           "id": 166,
@@ -1422,101 +1570,94 @@
           "position": 10,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": false,
-          "live_points": 2
+          "vice_captain": true,
+          "live_points": 8
         },
         {
-          "id": 79,
-          "name": "Evanilson",
+          "id": 379,
+          "name": "Isak",
           "position": 11,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         }
       ],
       "bench": [
         {
-          "id": 226,
-          "name": "Pickford",
+          "id": 567,
+          "name": "Horníček",
           "position": 12,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
-          "id": 449,
-          "name": "Hall",
+          "id": 566,
+          "name": "Silva",
           "position": 13,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 7
+          "live_points": 0
         },
         {
-          "id": 339,
-          "name": "Longstaff",
+          "id": 79,
+          "name": "Evanilson",
           "position": 14,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 305,
-          "name": "Davis",
+          "id": 233,
+          "name": "Mykolenko",
           "position": 15,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         }
       ],
-      "projected_rank": 8
+      "projected_rank": 9
     },
     {
-      "rank": 9,
-      "last_rank": 7,
-      "rank_change": -2,
+      "rank": 10,
+      "last_rank": 9,
+      "rank_change": -1,
       "entry_id": 3543962,
       "team_name": "Salah",
       "manager_name": "Salah Al Haddad",
-      "gw_points": 71,
-      "net_gw_points": 71,
+      "gw_points": 0,
+      "net_gw_points": 0,
       "total_points": 925,
       "projected_total_points": 925,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 2609987,
-      "league_gw_points": 71,
-      "picks_gw_points": 71,
-      "computed_gw_points": 71,
-      "history_gw_points": 71,
+      "overall_rank": 2753062,
+      "league_gw_points": 0,
+      "picks_gw_points": 0,
+      "computed_gw_points": 0,
+      "history_gw_points": 0,
       "score_verified": true,
       "synchronized": true,
-      "transfers": 2,
+      "transfers": 1,
       "transfer_cost": 0,
-      "official_bench_points": 1,
-      "computed_bench_points": 1,
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
       "active_chip": null,
       "captain": {
         "name": "Haaland",
-        "live_points": 13,
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
         "name": "Palmer",
-        "live_points": 1
+        "live_points": 0
       },
-      "automatic_subs": [
-        {
-          "entry": 3543962,
-          "element_in": 194,
-          "element_out": 100,
-          "event": 16
-        }
-      ],
+      "automatic_subs": [],
       "starting_xi": [
         {
           "id": 496,
@@ -1525,7 +1666,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 4,
@@ -1534,7 +1675,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
           "id": 115,
@@ -1543,7 +1684,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 14
+          "live_points": 0
         },
         {
           "id": 60,
@@ -1552,34 +1693,34 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 5
+          "live_points": 0
         },
         {
-          "id": 124,
-          "name": "Groß",
+          "id": 52,
+          "name": "Alysson",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
+        },
+        {
+          "id": 124,
+          "name": "Groß",
+          "position": 6,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
         },
         {
           "id": 154,
           "name": "Palmer",
-          "position": 6,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": true,
-          "live_points": 1
-        },
-        {
-          "id": 480,
-          "name": "Gibbs-White",
           "position": 7,
           "multiplier": 1,
           "captain": false,
-          "vice_captain": false,
-          "live_points": 2
+          "vice_captain": true,
+          "live_points": 0
         },
         {
           "id": 366,
@@ -1588,34 +1729,34 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 6
+          "live_points": 0
         },
         {
-          "id": 194,
-          "name": "Thomas-Asante",
+          "id": 480,
+          "name": "Gibbs-White",
           "position": 9,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
-        },
-        {
-          "id": 411,
-          "name": "Haaland",
-          "position": 10,
-          "multiplier": 2,
-          "captain": true,
-          "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
         },
         {
           "id": 79,
           "name": "Evanilson",
-          "position": 11,
+          "position": 10,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
+        },
+        {
+          "id": 411,
+          "name": "Haaland",
+          "position": 11,
+          "multiplier": 2,
+          "captain": true,
+          "vice_captain": false,
+          "live_points": 0
         }
       ],
       "bench": [
@@ -1638,8 +1779,8 @@
           "live_points": 0
         },
         {
-          "id": 100,
-          "name": "Carvalho",
+          "id": 194,
+          "name": "Thomas-Asante",
           "position": 14,
           "multiplier": 0,
           "captain": false,
@@ -1653,190 +1794,7 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
-        }
-      ],
-      "projected_rank": 9
-    },
-    {
-      "rank": 10,
-      "last_rank": 8,
-      "rank_change": -2,
-      "entry_id": 4150674,
-      "team_name": "heiaheia",
-      "manager_name": "Aleksander Strandmoe",
-      "gw_points": 70,
-      "net_gw_points": 70,
-      "total_points": 924,
-      "projected_total_points": 924,
-      "provisional_auto_subs": false,
-      "points_basis": "consistent_official_sources",
-      "overall_rank": 2655970,
-      "league_gw_points": 70,
-      "picks_gw_points": 70,
-      "computed_gw_points": 70,
-      "history_gw_points": 70,
-      "score_verified": true,
-      "synchronized": true,
-      "transfers": 1,
-      "transfer_cost": 0,
-      "official_bench_points": 6,
-      "computed_bench_points": 6,
-      "active_chip": null,
-      "captain": {
-        "name": "Evanilson",
-        "live_points": 2,
-        "multiplier": 2
-      },
-      "vice_captain": {
-        "name": "N.Jackson",
-        "live_points": 2
-      },
-      "automatic_subs": [
-        {
-          "entry": 4150674,
-          "element_in": 233,
-          "element_out": 8,
-          "event": 16
-        }
-      ],
-      "starting_xi": [
-        {
-          "id": 109,
-          "name": "Verbruggen",
-          "position": 1,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 8
-        },
-        {
-          "id": 115,
-          "name": "De Cuyper",
-          "position": 2,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 14
-        },
-        {
-          "id": 233,
-          "name": "Mykolenko",
-          "position": 3,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 1
-        },
-        {
-          "id": 566,
-          "name": "Silva",
-          "position": 4,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 10
-        },
-        {
-          "id": 13,
-          "name": "Rice",
-          "position": 5,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 4
-        },
-        {
-          "id": 426,
-          "name": "B.Fernandes",
-          "position": 6,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 15
-        },
-        {
-          "id": 40,
-          "name": "Rogers",
-          "position": 7,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 2
-        },
-        {
-          "id": 124,
-          "name": "Groß",
-          "position": 8,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 8
-        },
-        {
-          "id": 379,
-          "name": "Isak",
-          "position": 9,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 2
-        },
-        {
-          "id": 166,
-          "name": "N.Jackson",
-          "position": 10,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": true,
-          "live_points": 2
-        },
-        {
-          "id": 79,
-          "name": "Evanilson",
-          "position": 11,
-          "multiplier": 2,
-          "captain": true,
-          "vice_captain": false,
-          "live_points": 2
-        }
-      ],
-      "bench": [
-        {
-          "id": 567,
-          "name": "Horníček",
-          "position": 12,
-          "multiplier": 0,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 2
-        },
-        {
-          "id": 8,
-          "name": "Calafiori",
-          "position": 13,
-          "multiplier": 0,
-          "captain": false,
-          "vice_captain": false,
           "live_points": 0
-        },
-        {
-          "id": 428,
-          "name": "Cunha",
-          "position": 14,
-          "multiplier": 0,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 1
-        },
-        {
-          "id": 112,
-          "name": "Van Hecke",
-          "position": 15,
-          "multiplier": 0,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 3
         }
       ],
       "projected_rank": 10
@@ -1848,47 +1806,34 @@
       "entry_id": 5512258,
       "team_name": "Chili con Cairney",
       "manager_name": "William Lightfoot",
-      "gw_points": 75,
-      "net_gw_points": 75,
-      "total_points": 902,
-      "projected_total_points": 902,
+      "gw_points": 8,
+      "net_gw_points": 8,
+      "total_points": 910,
+      "projected_total_points": 910,
       "provisional_auto_subs": false,
-      "points_basis": "consistent_official_sources",
-      "overall_rank": 3435628,
-      "league_gw_points": 75,
-      "picks_gw_points": 75,
-      "computed_gw_points": 75,
-      "history_gw_points": 75,
-      "score_verified": true,
-      "synchronized": true,
+      "points_basis": "unverified",
+      "overall_rank": 3279750,
+      "league_gw_points": 8,
+      "picks_gw_points": 0,
+      "computed_gw_points": 8,
+      "history_gw_points": 0,
+      "score_verified": false,
+      "synchronized": false,
       "transfers": 0,
       "transfer_cost": 0,
-      "official_bench_points": 2,
-      "computed_bench_points": 2,
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
       "active_chip": null,
       "captain": {
         "name": "Haaland",
-        "live_points": 13,
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
         "name": "B.Fernandes",
-        "live_points": 15
+        "live_points": 0
       },
-      "automatic_subs": [
-        {
-          "entry": 5512258,
-          "element_in": 305,
-          "element_out": 8,
-          "event": 16
-        },
-        {
-          "entry": 5512258,
-          "element_in": 175,
-          "element_out": 356,
-          "event": 16
-        }
-      ],
+      "automatic_subs": [],
       "starting_xi": [
         {
           "id": 1,
@@ -1897,34 +1842,34 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 305,
-          "name": "Davis",
+          "id": 8,
+          "name": "Calafiori",
           "position": 2,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
-          "id": 115,
-          "name": "De Cuyper",
+          "id": 356,
+          "name": "Virgil",
           "position": 3,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 14
+          "live_points": 0
         },
         {
-          "id": 175,
-          "name": "van Ewijk",
+          "id": 115,
+          "name": "De Cuyper",
           "position": 4,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 40,
@@ -1933,34 +1878,34 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
-        },
-        {
-          "id": 94,
-          "name": "Schade",
-          "position": 6,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
           "id": 124,
           "name": "Groß",
-          "position": 7,
+          "position": 6,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
         },
         {
           "id": 426,
           "name": "B.Fernandes",
-          "position": 8,
+          "position": 7,
           "multiplier": 1,
           "captain": false,
           "vice_captain": true,
-          "live_points": 15
+          "live_points": 0
+        },
+        {
+          "id": 94,
+          "name": "Schade",
+          "position": 8,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
         },
         {
           "id": 249,
@@ -1969,7 +1914,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 411,
@@ -1978,7 +1923,7 @@
           "multiplier": 2,
           "captain": true,
           "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
         },
         {
           "id": 166,
@@ -1987,7 +1932,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 8
         }
       ],
       "bench": [
@@ -2007,11 +1952,11 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 8,
-          "name": "Calafiori",
+          "id": 305,
+          "name": "Davis",
           "position": 14,
           "multiplier": 0,
           "captain": false,
@@ -2019,8 +1964,8 @@
           "live_points": 0
         },
         {
-          "id": 356,
-          "name": "Virgil",
+          "id": 175,
+          "name": "van Ewijk",
           "position": 15,
           "multiplier": 0,
           "captain": false,
@@ -2037,32 +1982,32 @@
       "entry_id": 5556464,
       "team_name": "FC Mills Kaviar Mix",
       "manager_name": "Coung Dinh",
-      "gw_points": 90,
-      "net_gw_points": 90,
-      "total_points": 900,
-      "projected_total_points": 900,
+      "gw_points": 1,
+      "net_gw_points": 1,
+      "total_points": 901,
+      "projected_total_points": 901,
       "provisional_auto_subs": false,
-      "points_basis": "consistent_official_sources",
-      "overall_rank": 3523881,
-      "league_gw_points": 90,
-      "picks_gw_points": 90,
-      "computed_gw_points": 90,
-      "history_gw_points": 90,
-      "score_verified": true,
-      "synchronized": true,
-      "transfers": 0,
+      "points_basis": "unverified",
+      "overall_rank": 3627426,
+      "league_gw_points": 1,
+      "picks_gw_points": 0,
+      "computed_gw_points": 1,
+      "history_gw_points": 0,
+      "score_verified": false,
+      "synchronized": false,
+      "transfers": 1,
       "transfer_cost": 0,
-      "official_bench_points": 10,
-      "computed_bench_points": 10,
-      "active_chip": "freehit",
+      "official_bench_points": 0,
+      "computed_bench_points": 0,
+      "active_chip": null,
       "captain": {
-        "name": "Evanilson",
-        "live_points": 2,
+        "name": "Isak",
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
-        "name": "Gomez",
-        "live_points": 16
+        "name": "Barnes",
+        "live_points": 0
       },
       "automatic_subs": [],
       "starting_xi": [
@@ -2073,16 +2018,16 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
+          "live_points": 0
         },
         {
-          "id": 566,
-          "name": "Silva",
+          "id": 4,
+          "name": "Gabriel",
           "position": 2,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 10
+          "live_points": 0
         },
         {
           "id": 60,
@@ -2091,85 +2036,85 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 5
+          "live_points": 0
         },
         {
-          "id": 391,
-          "name": "Gvardiol",
+          "id": 504,
+          "name": "Vuskovic",
           "position": 4,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 5
+          "live_points": 0
         },
         {
-          "id": 86,
-          "name": "Lewis-Potter",
+          "id": 40,
+          "name": "Rogers",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         },
         {
-          "id": 95,
-          "name": "O.Dango",
+          "id": 366,
+          "name": "Wirtz",
           "position": 6,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 7
+          "live_points": 0
         },
         {
-          "id": 124,
-          "name": "Groß",
+          "id": 426,
+          "name": "B.Fernandes",
           "position": 7,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 8
-        },
-        {
-          "id": 127,
-          "name": "Gomez",
-          "position": 8,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": true,
-          "live_points": 16
+          "live_points": 0
         },
         {
           "id": 453,
           "name": "Barnes",
+          "position": 8,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": true,
+          "live_points": 0
+        },
+        {
+          "id": 271,
+          "name": "Muniz",
           "position": 9,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 18
+          "live_points": 0
         },
         {
-          "id": 634,
-          "name": "Fernandez-Pardo",
+          "id": 379,
+          "name": "Isak",
           "position": 10,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 7
-        },
-        {
-          "id": 79,
-          "name": "Evanilson",
-          "position": 11,
           "multiplier": 2,
           "captain": true,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
+        },
+        {
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "position": 11,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 1
         }
       ],
       "bench": [
         {
-          "id": 497,
-          "name": "Dubravka",
+          "id": 226,
+          "name": "Pickford",
           "position": 12,
           "multiplier": 0,
           "captain": false,
@@ -2177,31 +2122,31 @@
           "live_points": 0
         },
         {
-          "id": 106,
-          "name": "Thiago",
+          "id": 68,
+          "name": "Tavernier",
           "position": 13,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 5
+          "live_points": 0
         },
         {
-          "id": 4,
-          "name": "Gabriel",
+          "id": 31,
+          "name": "Konsa",
           "position": 14,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
-          "id": 388,
-          "name": "Guéhi",
+          "id": 112,
+          "name": "Van Hecke",
           "position": 15,
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         }
       ],
       "projected_rank": 12
@@ -2213,41 +2158,34 @@
       "entry_id": 3652830,
       "team_name": "Team KiwiXL",
       "manager_name": "Morten Fevang",
-      "gw_points": 56,
-      "net_gw_points": 56,
+      "gw_points": 0,
+      "net_gw_points": 0,
       "total_points": 758,
       "projected_total_points": 758,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 8142124,
-      "league_gw_points": 56,
-      "picks_gw_points": 56,
-      "computed_gw_points": 56,
-      "history_gw_points": 56,
+      "overall_rank": 8174797,
+      "league_gw_points": 0,
+      "picks_gw_points": 0,
+      "computed_gw_points": 0,
+      "history_gw_points": 0,
       "score_verified": true,
       "synchronized": true,
       "transfers": 0,
       "transfer_cost": 0,
-      "official_bench_points": 14,
-      "computed_bench_points": 14,
+      "official_bench_points": 0,
+      "computed_bench_points": 1,
       "active_chip": null,
       "captain": {
         "name": "Haaland",
-        "live_points": 13,
+        "live_points": 0,
         "multiplier": 2
       },
       "vice_captain": {
         "name": "Ødegaard",
-        "live_points": 2
+        "live_points": 0
       },
-      "automatic_subs": [
-        {
-          "entry": 3652830,
-          "element_in": 481,
-          "element_out": 356,
-          "event": 16
-        }
-      ],
+      "automatic_subs": [],
       "starting_xi": [
         {
           "id": 567,
@@ -2256,43 +2194,43 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
-        },
-        {
-          "id": 201,
-          "name": "Muñoz",
-          "position": 2,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 4
-        },
-        {
-          "id": 417,
-          "name": "Dalot",
-          "position": 3,
-          "multiplier": 1,
-          "captain": false,
-          "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
           "id": 112,
           "name": "Van Hecke",
+          "position": 2,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 201,
+          "name": "Muñoz",
+          "position": 3,
+          "multiplier": 1,
+          "captain": false,
+          "vice_captain": false,
+          "live_points": 0
+        },
+        {
+          "id": 417,
+          "name": "Dalot",
           "position": 4,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
-          "id": 481,
-          "name": "Anderson",
+          "id": 356,
+          "name": "Virgil",
           "position": 5,
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 5
+          "live_points": 0
         },
         {
           "id": 67,
@@ -2301,7 +2239,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
           "id": 95,
@@ -2310,7 +2248,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 7
+          "live_points": 0
         },
         {
           "id": 15,
@@ -2319,7 +2257,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": true,
-          "live_points": 2
+          "live_points": 0
         },
         {
           "id": 14,
@@ -2328,7 +2266,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 1
+          "live_points": 0
         },
         {
           "id": 411,
@@ -2337,7 +2275,7 @@
           "multiplier": 2,
           "captain": true,
           "vice_captain": false,
-          "live_points": 13
+          "live_points": 0
         },
         {
           "id": 379,
@@ -2346,7 +2284,7 @@
           "multiplier": 1,
           "captain": false,
           "vice_captain": false,
-          "live_points": 2
+          "live_points": 0
         }
       ],
       "bench": [
@@ -2360,8 +2298,8 @@
           "live_points": 0
         },
         {
-          "id": 356,
-          "name": "Virgil",
+          "id": 481,
+          "name": "Anderson",
           "position": 13,
           "multiplier": 0,
           "captain": false,
@@ -2375,7 +2313,7 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 3
+          "live_points": 0
         },
         {
           "id": 346,
@@ -2384,7 +2322,7 @@
           "multiplier": 0,
           "captain": false,
           "vice_captain": false,
-          "live_points": 11
+          "live_points": 1
         }
       ],
       "projected_rank": 13
