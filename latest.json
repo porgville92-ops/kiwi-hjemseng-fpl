@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:15:36.175Z",
+  "generated_at": "2026-12-26T00:13:22.757Z",
   "data_source": "FPL official API (direct)",
   "league": {
     "id": 202061,
@@ -1854,7 +1854,7 @@
       "projected_total_points": 902,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 3435629,
+      "overall_rank": 3435628,
       "league_gw_points": 75,
       "picks_gw_points": 75,
       "computed_gw_points": 75,
@@ -2043,7 +2043,7 @@
       "projected_total_points": 900,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 3523883,
+      "overall_rank": 3523882,
       "league_gw_points": 90,
       "picks_gw_points": 90,
       "computed_gw_points": 90,
@@ -2219,7 +2219,7 @@
       "projected_total_points": 758,
       "provisional_auto_subs": false,
       "points_basis": "consistent_official_sources",
-      "overall_rank": 8142139,
+      "overall_rank": 8142133,
       "league_gw_points": 56,
       "picks_gw_points": 56,
       "computed_gw_points": 56,
