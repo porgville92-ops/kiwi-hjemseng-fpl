@@ -1,0 +1,51 @@
+name: Arkiver manglende GW-rapporter
+on:
+  schedule:
+    - cron: '23 8,9,12,19 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/archive-recap.yml'
+permissions:
+  contents: write
+concurrency:
+  group: archive-gw-recap
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lagre kontrollerte rapporter som mangler i arkivet
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const file='reports/index.json';
+          const local=JSON.parse(fs.readFileSync(file,'utf8'));
+          if(local.schema!==1||local.season!=='2026/27')throw Error('Ukjent sesong');
+          const base='https://kiwi-hjemseng-fantasy.vercel.app/api/';
+          async function read(path){
+            const r=await fetch(base+path,{signal:AbortSignal.timeout(45000)});
+            if(!r.ok)throw Error('HTTP '+r.status);
+            return r.json();
+          }
+          let gw=19;
+          while(local.reports.some(r=>r.gw===gw))gw++;
+          if(gw>38||gw>JSON.parse(fs.readFileSync('latest.json','utf8')).gameweek.id)process.exit(0);
+          const check=await read('round-check?gw='+gw);
+          if(!check.ready||check.gw!==gw||check.standings?.length!==13||check.standings.some(x=>x.issues.length))process.exit(0);
+          const source=await read('reports?archive='+Date.now());
+          const item=source.reports.find(r=>r.gw===gw);
+          if(source.season!==local.season||!item?.text?.startsWith('🥝 KIWI HJEMSENG – GW'+gw+' ')||item.text.length>8000||!Number.isFinite(Date.parse(item.published_at))||!Number.isFinite(Date.parse(item.source_generated_at)))throw Error('Mangler gyldig rapport');
+          const {published_at,source_generated_at,text}=item;
+          local.reports.unshift({gw,published_at,source_generated_at,text});
+          fs.writeFileSync(file,JSON.stringify(local,null,2)+'\n');
+          NODE
+          if git diff --quiet -- reports/index.json; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reports/index.json
+          git commit -m 'Arkiver kontrollert GW-rapport'
+          git push origin HEAD:main
